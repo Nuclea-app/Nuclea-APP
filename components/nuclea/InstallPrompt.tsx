@@ -3,6 +3,8 @@
 import { useState, useEffect } from "react";
 import { X, Share } from "lucide-react";
 
+import { avisoDeCookiesCerrado } from "@/lib/avisoDeCookies";
+
 export function InstallPrompt() {
   const [showPrompt, setShowPrompt] = useState(false);
 
@@ -19,7 +21,8 @@ export function InstallPrompt() {
     // Verificar si el usuario ya cerró el prompt antes
     const hasClosedPrompt = localStorage.getItem("nuclea-install-prompt-closed");
 
-    if (isIOSDevice && !isStandaloneMode && !hasClosedPrompt) {
+    // Los dos salen abajo: en la primera visita manda el de cookies.
+    if (isIOSDevice && !isStandaloneMode && !hasClosedPrompt && avisoDeCookiesCerrado()) {
       setTimeout(() => setShowPrompt(true), 1000); // Dar un respiro a la carga inicial
     }
   }, []);

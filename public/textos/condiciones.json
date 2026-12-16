@@ -1,0 +1,231 @@
+{
+  "titulo": "Condiciones de uso",
+  "version": "2026-12-16-provisional",
+  "actualizado": "16 de diciembre de 2026",
+  "provisional": true,
+  "secciones": [
+    {
+      "id": "quien",
+      "titulo": "1. Quién presta el servicio",
+      "bloques": [
+        {
+          "p": "NÚCLEA es un servicio prestado por [[pendiente: razón social, NIF y domicilio de la empresa]]. Estos datos son obligatorios por ley y faltan a propósito: no nos los inventamos."
+        },
+        {
+          "p": "Dirección de contacto para cualquier asunto relacionado con el servicio, incluidas estas condiciones: {correo}."
+        }
+      ]
+    },
+    {
+      "id": "aceptacion",
+      "titulo": "2. Qué aceptas al registrarte",
+      "bloques": [
+        {
+          "p": "Al crear una cuenta aceptas estas condiciones y confirmas que has leído la [Política de privacidad](/privacidad). Te lo pedimos con una casilla para cada cosa y guardamos qué versión aceptaste y cuándo. Si no estás de acuerdo con alguna parte, no crees la cuenta."
+        },
+        {
+          "p": "Recibir recordatorios y novedades va aparte y es voluntario: puedes decir que no, y puedes cambiar de idea cuando quieras desde tu perfil, sin que eso afecte a tus cápsulas."
+        },
+        {
+          "p": "Si publicamos una versión nueva que cambie algo importante, te la enseñaremos y te pediremos que la aceptes antes de seguir."
+        }
+      ]
+    },
+    {
+      "id": "que-es",
+      "titulo": "3. Qué es NÚCLEA",
+      "bloques": [
+        {
+          "p": "NÚCLEA guarda recuerdos —fotos, vídeos, audios, notas y dibujos— dentro de espacios que llamamos cápsulas. Cada cápsula está pensada para llegar algún día a una persona destinataria que tú eliges: bien porque tú decidas entregarla, bien porque dejes de entrar durante el tiempo que se describe en el [apartado 8](/condiciones#entrega)."
+        },
+        {
+          "p": "NÚCLEA no es una red social, no es un servicio de copia de seguridad y no sustituye a un testamento ni a ningún otro documento con efectos jurídicos sobre tu herencia. Entregar una cápsula no transmite la propiedad de nada más que del contenido que hay dentro."
+        }
+      ]
+    },
+    {
+      "id": "estado",
+      "titulo": "4. En qué estado está el servicio hoy",
+      "bloques": [
+        {
+          "destacado": {
+            "titulo": "Léelo antes de subir nada",
+            "bloques": [
+              {
+                "p": "NÚCLEA está en desarrollo activo y no todo lo que el producto promete está encendido. Lo que sigue es la lista honesta, a día de hoy:"
+              },
+              {
+                "lista": [
+                  "**Funciona:** registrarte, crear cápsulas, guardar recuerdos dentro de ellas, programar mensajes futuros, configurar quién las recibirá, entregarlas cuando tú decidas y descargar lo que has guardado.",
+                  "**Los planes todavía no se cobran.** Puedes contratarlos dentro de la aplicación, pero sin ningún cargo. Los precios que veas allí son los previstos para cuando se active el cobro.",
+                  "**La entrega automática por inactividad no está encendida.** Está construida y el comportamiento se describe en el [apartado 8](/condiciones#entrega), porque es el núcleo del producto, pero hoy no se ejecuta sola. No confíes todavía en que tu cápsula llegue sin que tú la entregues.",
+                  "**Puede haber fallos, interrupciones y pérdida de contenido.** No uses NÚCLEA como copia única de un recuerdo que no quieras perder. Conserva tus originales."
+                ]
+              },
+              {
+                "p": "Cuando cambie alguna de estas cosas, te lo diremos y actualizaremos este apartado con la fecha."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cuenta",
+      "titulo": "5. Tu cuenta",
+      "bloques": [
+        {
+          "lista": [
+            "Los datos que nos des al registrarte tienen que ser tuyos y ciertos. El correo importa especialmente: es por donde te avisamos de todo lo que afecta a tus cápsulas.",
+            "Tu contraseña la custodias tú. Si crees que alguien ha entrado en tu cuenta, escríbenos a {correo} cuanto antes.",
+            "Si pierdes el acceso, puedes restablecer la contraseña desde la propia aplicación con un código que enviamos a tu correo.",
+            "Edad mínima para registrarse: [[pendiente de decidir y de revisión jurídica]]."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contenido",
+      "titulo": "6. Qué puedes guardar y qué no",
+      "bloques": [
+        {
+          "lista": [
+            "Puedes guardar contenido del que tengas derecho a disponer. Si en un recuerdo aparecen otras personas, eres tú quien responde de poder guardarlo y de que algún día se entregue a la persona que has designado.",
+            "No se puede guardar contenido ilícito, ni que vulnere derechos de terceros, ni material de abuso sexual infantil, ni contenido cuya mera tenencia esté prohibida.",
+            "Cada cápsula tiene un límite de almacenamiento asociado a su tipo. Al alcanzarlo no se pueden subir más recuerdos a esa cápsula."
+          ]
+        },
+        {
+          "p": "No revisamos lo que guardas: nuestro panel interno no muestra el contenido de las cápsulas y no lo miramos en el funcionamiento normal del servicio. Eso significa también que no podemos detectar por nuestra cuenta un incumplimiento de este apartado. Si recibimos una denuncia fundada o una orden de una autoridad competente, podemos suspender una cuenta o retirar contenido; cualquier acceso excepcional al contenido queda registrado. El procedimiento exacto está [[pendiente de escribir con la asesoría]]."
+        }
+      ]
+    },
+    {
+      "id": "propiedad",
+      "titulo": "7. Tu contenido sigue siendo tuyo",
+      "bloques": [
+        {
+          "p": "Lo que subes es tuyo. Nos autorizas únicamente a lo imprescindible para prestarte el servicio: almacenarlo, copiarlo entre nuestros sistemas, transformarlo técnicamente cuando haga falta (por ejemplo, generar una miniatura o una versión más ligera de un vídeo), transmitirlo a tu dispositivo y entregarlo a la persona que tú designes."
+        },
+        {
+          "p": "No vendemos tu contenido, no lo usamos para publicidad y no lo usamos para entrenar sistemas de inteligencia artificial."
+        }
+      ]
+    },
+    {
+      "id": "entrega",
+      "titulo": "8. Destinatario, entrega y protocolo de inactividad",
+      "bloques": [
+        {
+          "p": "Antes de activar una cápsula tienes que designar a la persona que la recibirá: nombre, apellidos y correo electrónico. Si eliges entrega física hace falta además una dirección postal."
+        },
+        {
+          "destacado": {
+            "titulo": "Lo que tienes que entender antes de activar",
+            "bloques": [
+              {
+                "p": "La entrega por inactividad se dispara porque dejas de entrar, no porque hayamos comprobado que has fallecido. El plazo previsto es: tres meses sin entrar en NÚCLEA, aviso por correo y notificación; quince días más, aviso final; siete días más, entrega automática a la persona que designaste."
+              },
+              {
+                "p": "Inactividad significa **no entrar**, no «no subir nada»: cualquier entrada válida reinicia el contador. Este protocolo forma parte del producto y no se puede desactivar. Si eso no es lo que quieres, NÚCLEA no es el servicio que buscas."
+              },
+              {
+                "p": "Como se dice en el [apartado 4](/condiciones#estado), hoy este proceso todavía no está encendido."
+              }
+            ]
+          }
+        },
+        {
+          "lista": [
+            "El correo con el que avisamos a la persona destinataria no revela el contenido de la cápsula. Antes de abrirla tiene que verificar su identidad.",
+            "**La entrega no se puede deshacer.** Una vez entregada, la copia es de quien la ha recibido: ni tú ni nosotros la podemos retirar, y esa cápsula deja de poder borrarse.",
+            "Después de entregarla, quien creó la cápsula tiene siete días para descargarse una copia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recibir",
+      "titulo": "9. Si recibes una cápsula",
+      "bloques": [
+        {
+          "lista": [
+            "Recibir una cápsula no cuesta nada. Si la abres en la aplicación, queda vinculada a tu cuenta y no se puede abrir desde otra.",
+            "Tienes doce meses para abrirla desde que se te entrega, y te avisamos antes de que termine ese plazo.",
+            "Desde que la abres por primera vez puedes verla y descargarla entera, gratis, durante doce meses.",
+            "Después la conservas sin coste mientras tengas una cápsula propia activa. Si no la tienes, puedes contratar un mantenimiento anual, que depende de lo que ocupe la cápsula. Si no haces ninguna de las dos cosas, la cápsula se cierra y deja de poder verse. Te avisaremos con antelación para que puedas descargarla.",
+            "Los mensajes futuros que aún no se hayan abierto no se pierden al cerrarse la cápsula: se entregan gratis en su fecha.",
+            "Puedes ver y descargar lo que has recibido, pero no modificarlo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pagos",
+      "titulo": "10. Precios y pagos",
+      "bloques": [
+        {
+          "lista": [
+            "**Hoy no se cobra ningún plan.** Cuando empecemos a cobrar te avisaremos con antelación y hará falta que lo contrates de forma expresa. No habrá cargo automático por dejar pasar el final de un periodo de prueba.",
+            "Lo que se contrate dentro de la aplicación se pagará a través de App Store o de Google Play. Las renovaciones y las cancelaciones se gestionan en la cuenta que tengas en esa tienda, no en NÚCLEA.",
+            "**La cápsula física** es un producto aparte que se paga una sola vez, con tarjeta o Bizum, cuando esté disponible en la aplicación. Verás el precio total, con el envío, antes de pagar.",
+            "Facturación, devoluciones y derecho de desistimiento: [[pendiente de redactar con revisión jurídica]]."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baja",
+      "titulo": "11. Baja y eliminación de la cuenta",
+      "bloques": [
+        {
+          "lista": [
+            "Puedes dejar de usar NÚCLEA cuando quieras.",
+            "Para eliminar tu cuenta tienes dos caminos: dentro de la aplicación, al final de tu perfil, o desde [nuclea.app/eliminar-cuenta](/eliminar-cuenta), que funciona con el navegador y sin instalar nada. También puedes escribirnos a {correo} desde la dirección con la que te registraste.",
+            "Una cápsula que ya se entregó no se puede eliminar: la copia pertenece a la persona que la recibió.",
+            "Qué se borra, qué se conserva y durante cuánto tiempo está explicado en la [Política de privacidad](/privacidad#conservacion)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "responsabilidad",
+      "titulo": "12. Disponibilidad y responsabilidad",
+      "bloques": [
+        {
+          "p": "No garantizamos que el servicio funcione sin interrupciones ni sin errores, y en el estado actual de desarrollo es previsible que los haya. Guarda tus originales."
+        },
+        {
+          "p": "Nada de lo escrito aquí limita tu responsabilidad ni la nuestra en los casos en que la ley no lo permite, ni los derechos que la normativa española reconoce a las personas consumidoras. La cláusula de limitación de responsabilidad está [[pendiente de redacción jurídica]]."
+        }
+      ]
+    },
+    {
+      "id": "cambios",
+      "titulo": "13. Cambios en estas condiciones",
+      "bloques": [
+        {
+          "p": "Si cambiamos estas condiciones te avisaremos por correo o dentro de la aplicación con antelación razonable. Si el cambio es sustancial y no lo aceptas, puedes darte de baja y pedirnos una copia de tus datos antes de irte."
+        }
+      ]
+    },
+    {
+      "id": "ley",
+      "titulo": "14. Ley aplicable y reclamaciones",
+      "bloques": [
+        {
+          "p": "Estas condiciones se rigen por la legislación española. Si eres consumidora o consumidor, puedes reclamar ante los juzgados de tu domicilio. El resto de fueros y el procedimiento de reclamación están [[pendientes de revisión jurídica]]."
+        }
+      ]
+    },
+    {
+      "id": "contacto",
+      "titulo": "15. Contacto",
+      "bloques": [
+        {
+          "p": "Para cualquier cosa relacionada con estas condiciones o con tu cuenta: {correo}."
+        }
+      ]
+    }
+  ]
+}

@@ -22,9 +22,17 @@ const nextConfig: NextConfig = {
   async headers() {
     const isProd = process.env.NODE_ENV === "production";
 
-    if (!isProd) return [];
+    // Los textos legales y la ayuda, que también lee la app (el visor web de
+    // Expo los pide desde otro origen). Son públicos: no hay nada que proteger.
+    const textos = {
+      source: '/textos/:documento*',
+      headers: [{ key: 'Access-Control-Allow-Origin', value: '*' }],
+    };
+
+    if (!isProd) return [textos];
 
     return [
+      textos,
       {
         source: '/(.*)',
         headers: [

@@ -37,6 +37,7 @@ export const metadata: Metadata = {
 
 import { ServiceWorkerRegistration } from "@/components/nuclea/ServiceWorkerRegistration";
 import { InstallPrompt } from "@/components/nuclea/InstallPrompt";
+import { AvisoDeCookies } from "@/components/nuclea/AvisoDeCookies";
 import { Toaster } from "@/components/ui/sonner";
 
 export default function RootLayout({
@@ -59,6 +60,7 @@ export default function RootLayout({
         <ServiceWorkerRegistration />
         <InstallPrompt />
         {children}
+        <AvisoDeCookies />
         <Toaster position="bottom-center" richColors />
       </body>
     </html>

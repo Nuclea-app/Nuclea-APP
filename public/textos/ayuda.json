@@ -1,0 +1,162 @@
+{
+  "titulo": "Preguntas frecuentes",
+  "version": "2026-12-16",
+  "actualizado": "16 de diciembre de 2026",
+  "provisional": false,
+  "secciones": [
+    {
+      "id": "que-es",
+      "titulo": "¿Qué es una cápsula?",
+      "bloques": [
+        {
+          "p": "Un espacio donde guardas fotos, vídeos, audios, notas y dibujos para una persona concreta. Llega a sus manos cuando tú decides entregarla, o si dejas de entrar en NÚCLEA durante mucho tiempo."
+        }
+      ]
+    },
+    {
+      "id": "tipos",
+      "titulo": "¿Qué tipos de cápsula hay?",
+      "bloques": [
+        {
+          "lista": [
+            "**Legacy:** deja tu herencia emocional a quienes más quieres.",
+            "**2gether:** regálale a tu mitad vuestra historia convertida en recuerdos.",
+            "**Origin:** preserva su vida desde el nacimiento, recuerdo a recuerdo.",
+            "**Pet:** una vida compartida, convertida en un regalo.",
+            "**Open:** una cápsula libre, tú decides qué crear y para quién.",
+            "**We:** un regalo creado entre todos para demostrarle cuánto le queréis."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prueba",
+      "titulo": "¿Puedo probar antes de contratar?",
+      "bloques": [
+        {
+          "p": "Sí. Las cápsulas de suscripción empiezan con catorce días de prueba. Al terminar no se te cobra nada de forma automática: decides tú si quieres continuar."
+        }
+      ]
+    },
+    {
+      "id": "se-entera",
+      "titulo": "¿La otra persona se entera de que le estoy haciendo una cápsula?",
+      "bloques": [
+        {
+          "p": "No. No le escribimos hasta que se entrega. El correo que recibe entonces tampoco cuenta lo que hay dentro."
+        }
+      ]
+    },
+    {
+      "id": "entregar",
+      "titulo": "¿Cómo se entrega una cápsula?",
+      "bloques": [
+        {
+          "p": "Desde la propia cápsula, en «Entregar cápsula». La persona que elegiste recibe un correo con un código y una forma de confirmar que es ella. Una vez entregada no se puede deshacer, y tienes siete días para descargarte una copia."
+        }
+      ]
+    },
+    {
+      "id": "inactividad",
+      "titulo": "¿Qué pasa si dejo de entrar?",
+      "bloques": [
+        {
+          "p": "A los tres meses sin entrar te avisamos por correo y con una notificación. Quince días después te mandamos un último aviso y, siete días más tarde, la cápsula se entrega a quien elegiste. Basta con que entres una vez para que la cuenta vuelva a empezar."
+        },
+        {
+          "p": "Esta entrega automática está construida, pero todavía no está encendida. Te avisaremos cuando lo esté."
+        }
+      ]
+    },
+    {
+      "id": "mensajes-futuros",
+      "titulo": "¿Qué es un mensaje futuro?",
+      "bloques": [
+        {
+          "p": "Un mensaje que se abre en la fecha que tú elijas, aunque falten años. Hasta ese día quien recibe la cápsula sabe que existe, pero no puede leerlo."
+        }
+      ]
+    },
+    {
+      "id": "recibir",
+      "titulo": "He recibido una cápsula. ¿Qué hago?",
+      "bloques": [
+        {
+          "p": "Abre la aplicación, entra en «Cápsulas» y pulsa «He recibido una cápsula». Si te ha llegado por correo, escribe el código que viene en él. Si te ha llegado a casa, lee el QR con la cámara y escribe la clave que la acompaña."
+        }
+      ]
+    },
+    {
+      "id": "cuanto-dura",
+      "titulo": "¿Cuánto tiempo puedo ver una cápsula que he recibido?",
+      "bloques": [
+        {
+          "p": "Doce meses gratis desde que la abres por primera vez, y puedes descargarla entera cuando quieras. Después la conservas sin coste si tienes una cápsula propia activa, o con un mantenimiento anual. Te avisamos antes de que termine el plazo."
+        }
+      ]
+    },
+    {
+      "id": "clave-bloqueada",
+      "titulo": "He fallado la clave varias veces y no me deja seguir",
+      "bloques": [
+        {
+          "p": "Después de cinco intentos el QR se bloquea durante treinta minutos, para que nadie pueda probar claves al azar. Pasado ese tiempo puedes volver a intentarlo."
+        }
+      ]
+    },
+    {
+      "id": "descargar",
+      "titulo": "¿Puedo descargar lo que he guardado?",
+      "bloques": [
+        {
+          "p": "Sí, siempre gratis. Desde la cápsula, en «Descargar todo», preparamos uno o varios archivos con tus fotos, vídeos y audios, y tus notas en PDF."
+        }
+      ]
+    },
+    {
+      "id": "privacidad",
+      "titulo": "¿Quién puede ver mis recuerdos?",
+      "bloques": [
+        {
+          "p": "Tú y, cuando se entregue, la persona que elegiste. El equipo de NÚCLEA no accede al contenido en el funcionamiento normal del servicio. Está explicado con detalle, también lo que todavía falta por hacer, en la [Política de privacidad](/privacidad#cifrado)."
+        }
+      ]
+    },
+    {
+      "id": "contrasena",
+      "titulo": "He olvidado mi contraseña",
+      "bloques": [
+        {
+          "p": "En la pantalla de inicio de sesión pulsa en la opción de recuperar la contraseña y te enviaremos un código a tu correo. Si ya no tienes acceso a ese correo, escríbenos a {correo}."
+        }
+      ]
+    },
+    {
+      "id": "avisos",
+      "titulo": "No quiero recibir recordatorios ni novedades",
+      "bloques": [
+        {
+          "p": "Puedes desactivarlos en tu perfil, en «Recordatorios y novedades». Seguirás recibiendo los avisos que afectan a tus cápsulas, como los vencimientos y las entregas."
+        }
+      ]
+    },
+    {
+      "id": "eliminar",
+      "titulo": "¿Cómo elimino mi cuenta?",
+      "bloques": [
+        {
+          "p": "Al final de tu perfil, en «Eliminar mi cuenta», o desde [nuclea.app/eliminar-cuenta](/eliminar-cuenta) sin instalar nada. Antes de confirmar te explicamos qué se borra y qué no."
+        }
+      ]
+    },
+    {
+      "id": "contacto",
+      "titulo": "No encuentro lo que busco",
+      "bloques": [
+        {
+          "p": "Escríbenos a {correo} y te respondemos."
+        }
+      ]
+    }
+  ]
+}

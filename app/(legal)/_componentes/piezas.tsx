@@ -140,5 +140,3 @@ export function Lista({ children }: { children: React.ReactNode }) {
   );
 }
 
-/** Fecha de la última revisión del texto, compartida por los dos documentos. */
-export const ULTIMA_ACTUALIZACION = "28 de septiembre de 2026";

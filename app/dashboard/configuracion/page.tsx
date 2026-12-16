@@ -7,7 +7,7 @@ import { ChevronRight, LogOut } from "lucide-react";
 import { CORREO_SOPORTE } from "@/lib/contacto";
 
 /**
- * Los tres enlaces de la sección «Cuenta».
+ * Los enlaces de la sección «Cuenta».
  *
  * No son decoración: las tiendas piden que las condiciones y la privacidad se
  * alcancen desde dentro del producto —no solo desde la ficha— y que la
@@ -18,6 +18,7 @@ const ENLACES_DE_CUENTA = [
   { href: "/eliminar-cuenta", texto: "Eliminar mi cuenta" },
   { href: "/condiciones", texto: "Condiciones de uso" },
   { href: "/privacidad", texto: "Política de privacidad" },
+  { href: "/ayuda", texto: "Preguntas frecuentes" },
 ];
 
 export default function ConfigPage() {
