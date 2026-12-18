@@ -1,7 +1,7 @@
 {
   "titulo": "Preguntas frecuentes",
-  "version": "2026-12-16",
-  "actualizado": "16 de diciembre de 2026",
+  "version": "2026-12-18",
+  "actualizado": "18 de diciembre de 2026",
   "provisional": false,
   "secciones": [
     {
@@ -101,6 +101,18 @@
       "bloques": [
         {
           "p": "Después de cinco intentos el QR se bloquea durante treinta minutos, para que nadie pueda probar claves al azar. Pasado ese tiempo puedes volver a intentarlo."
+        }
+      ]
+    },
+    {
+      "id": "denunciar",
+      "titulo": "He recibido una cápsula que no quiero, o con algo inadecuado",
+      "bloques": [
+        {
+          "p": "Al final de la cápsula, pulsa «Denunciar esta cápsula» y cuéntanos qué ocurre. Lo lee nuestro equipo, y a quien la creó no le decimos nada."
+        },
+        {
+          "p": "Desde ahí puedes además bloquear a esa persona: dejas de ver sus cápsulas y de recibir sus correos. Si cambias de idea, lo deshaces en tu perfil, en «Personas bloqueadas»."
         }
       ]
     },

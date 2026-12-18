@@ -139,6 +139,10 @@ model User {
   esAdministradora    Boolean              @default(false) @map("es_administradora")
   physicalOrders      PhysicalOrder[]
   consents            UserConsent[]
+  reportsMade         ContentReport[]      @relation("DenunciasHechas")
+  reportsReceived     ContentReport[]      @relation("DenunciasRecibidas")
+  blocksMade          UserBlock[]          @relation("BloqueosHechos")
+  blocksReceived      UserBlock[]          @relation("BloqueosRecibidos")
 
   @@index([lastActivityAt])
   @@map("users")
@@ -235,6 +239,7 @@ model Capsule {
   encryptionVersion Int @default(0)
   physicalOrders PhysicalOrder[]
 
+  reports              ContentReport[]
   @@index([userId, createdAt])
   // El estado va DELANTE en los cuatro: los crons barren por estado y luego
   // por fecha, y un indice que empieza por la fecha no les sirve.
@@ -892,4 +897,36 @@ model UserConsent {
   createdAt DateTime @default(now()) @map("created_at")
   @@index([userId, type, createdAt])
   @@map("user_consents")
+}
+
+model ContentReport {
+  id         String    @id @default(cuid())
+  reporterId String?   @map("reporter_id")
+  reporter   User?     @relation("DenunciasHechas", fields: [reporterId], references: [id], onDelete: SetNull)
+  reportedId String?   @map("reported_id")
+  reported   User?     @relation("DenunciasRecibidas", fields: [reportedId], references: [id], onDelete: SetNull)
+  capsuleId  String?   @map("capsule_id")
+  capsule    Capsule?  @relation(fields: [capsuleId], references: [id], onDelete: SetNull)
+  reason     String
+  detail     String?
+  status     String    @default("ABIERTA")
+  note       String?
+  createdAt  DateTime  @default(now()) @map("created_at")
+  resolvedAt DateTime? @map("resolved_at")
+
+  @@index([status, createdAt])
+  @@map("content_reports")
+}
+
+model UserBlock {
+  id        String   @id @default(cuid())
+  blockerId String   @map("blocker_id")
+  blocker   User     @relation("BloqueosHechos", fields: [blockerId], references: [id], onDelete: Cascade)
+  blockedId String   @map("blocked_id")
+  blocked   User     @relation("BloqueosRecibidos", fields: [blockedId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@unique([blockerId, blockedId])
+  @@index([blockedId])
+  @@map("user_blocks")
 }
